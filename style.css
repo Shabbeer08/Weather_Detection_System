@@ -1,0 +1,67 @@
+/* General Body Styles */
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  background-image: url('https://wallpaperaccess.com/full/1318310.jpg'); /* Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* Weather Card Custom Styles */
+.weather-card {
+    border: none;
+    border-radius: 1rem;
+    background-color: var(--bs-body-bg); /* Use Bootstrap's background color variable */
+    
+}
+
+/* Weather Icon Styles */
+.weather-icon i {
+    font-size: 6rem; /* Large icon size */
+    color: var(--bs-primary); /* Use Bootstrap's primary color */
+    transition: color 0.3s ease; /* Smooth transition for color changes */
+}
+
+/* Responsive Spacing */
+@media (max-width: 768px) {
+    #search-form .form-control {
+        width: 75% !important;
+    }
+    .weather-card .display-3 {
+        font-size: 3.5rem;
+    }
+}
+
+/* Dark Mode Styles */
+[data-bs-theme='dark'] .weather-card {
+    background-color: #010008; /* A slightly lighter dark for the card */
+    
+}
+
+[data-bs-theme='dark'] .weather-icon i {
+    color: var(--bs-warning); /* A nice yellow for icons in dark mode */
+}
+
+[data-bs-theme='dark'] body {
+    background-color: #090909; /* Dark background for dark mode */
+    color: #f4f1f1; /* Light text color for better contrast */
+    
+    
+    font-weight: bold;
+    color: var(--bs-light); /* Use Bootstrap's light color variable */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Subtle shadow for better readability */
+}
+
+[data-bs-theme='light'] body {
+    background-color: #fffdfd; /* Light background for light mode */
+    color: #1e1f1f; /* Dark text color for better contrast */
+    
+    
+    font-weight: bold;
+    color: var(--bs-dark); /* Use Bootstrap's dark color variable */
+    text-shadow: 2px 2px 4px rgba(192, 168, 168, 0.5); /* Subtle shadow for better readability */
+}
